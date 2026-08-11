@@ -1,0 +1,70 @@
+:root {
+  --ink: #08262f;
+  --ink-soft: #35525c;
+  --foam: #f3faf7;
+  --sea: #0b3d4a;
+  --sea-mid: #146377;
+  --mint: #7ed6c1;
+  --mint-deep: #3faf97;
+  --coral: #f4a261;
+  --coral-deep: #e07a3d;
+  --line: rgba(11, 61, 74, 0.12);
+  --shadow: 0 24px 60px rgba(8, 38, 47, 0.12);
+  --radius: 22px;
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Figtree', sans-serif;
+  color: var(--ink);
+  background: var(--foam);
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(1200px 700px at 10% -10%, rgba(126, 214, 193, 0.45), transparent 55%),
+    radial-gradient(900px 600px at 100% 0%, rgba(244, 162, 97, 0.28), transparent 50%),
+    radial-gradient(800px 500px at 70% 100%, rgba(20, 99, 119, 0.18), transparent 55%),
+    linear-gradient(180deg, #e8f6f1 0%, #f7fbf9 45%, #eef6f3 100%);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+:focus-visible {
+  outline: 3px solid var(--mint);
+  outline-offset: 3px;
+}
